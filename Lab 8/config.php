@@ -1,0 +1,3 @@
+<?php
+$collegeName = "ABC University";
+?>
